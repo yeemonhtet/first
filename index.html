@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="h-screen flex flex-col overflow-hidden">
+    <nav class="grid grid-cols-12 gap-4 bg-slate-500 p-1">
+        <div class="col-span-5 flex justify-between p-1">
+            <div>FoodLog</div>
+            <div class="flex gap-4 px-2 py-1">
+                <div>Recipes</div>
+                <div>Meal Plan</div>
+                <div>Shopping List</div>
+                <div>Favorites</div>
+            </div>
+        </div>
+        <div class="col-span-4 flex justify-center p-1">
+            <div class="text-center">Search</div>
+        </div>
+        <div class="col-span-3 flex justify-between p-1">
+            <div>Add Recipe</div>
+            <div>Profile</div>
+        </div>
+    </nav>
+    <div class="grid grid-cols-12">
+        <div class="col-span-3 h-screen ">
+            <nav class="bg-slate-400">CATEGORIES</nav>
+            <button class="text-xl border border-slate-500 bg-slate-300 px-2 py-1 m-5 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">All Dishes</button><br>
+            <button class="text-xl border border-slate-500 bg-slate-300 px-2 py-1 m-5 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">Breakfast</button><br>
+            <button class="text-xl border border-slate-500 bg-slate-300 px-2 py-1 m-5 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">Noodle & Rice</button><br>
+            <button class="text-xl border border-slate-500 bg-slate-300 px-2 py-1 m-5 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">Snacks</button>
+        </div>
+        <div class="col-span-6 h-screen overflow-y-auto bg-slate-200">
+            <nav class="bg-slate-400 sticky top-0">Repices</nav>
+            <br>
+            <div class="scrollbar-gutter-stable overflow-auto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYCUUgmoerkoo6dp-n2CjtTgQ1NNy-k8FRCy5nz4XPxg&s=10" width="200" height="200" >
+            <button class="text-lg border border-slate-300 bg-slate-300 px-1 py-1 m-3 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">Mohinga</button>
+            <p>To make mohinga, poach catfish (or another firm white fish) with lemongrass and turmeric, flake the meat into an aromatic sautéed base of onions, garlic, ginger, paprika, and shrimp paste, then simmer it with the reserved broth and a chickpea or toasted rice flour slurry before ladling over rice vermicelli.</p>
+
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkl2r49Mif6otT5E6_HtfNUunTEbLjlIIrGatcE-a7Vw&s=10" width="200" height="200" >
+            <button class="text-lg border border-slate-300 bg-slate-300 px-1 py-1 m-3 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300">Garlic Fried Rice</button>
+            <p>Sinangag is a traditional Filipino garlic fried rice—usually made with cold, day-old rice, lots of toasted garlic, oil, and simple seasoning—and it's the backbone of classic silog breakfasts. For a straightforward stovetop version, check out the Panlasang Pinoy Garlic Fried Rice recipe or the Serious Eats Garlic Fried Rice recipe if you want to infuse the oil first and reserve crispy bits for topping.</p>
+
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTau-b5Ge_4mWYN9g6M48gwAeJXU7U4o8ZgrUbyGXxeTw&s=10" width="200" height="200" >
+            <button class="text-lg border border-slate-300 bg-slate-300 px-1 py-1 m-3 rounded-xl cursor-pointer hover:bg-slate-500 transition delay-150 duration-300"></button>
+            <p>Burmese tea leaf salad (lahpet thoke) balances earthy, tangy tea leaves with crisp greens, juicy tomatoes, and a heavy dose of toasted nuts and fried crunch. If you don't have jars of fermented laphet on hand, a quick steeped-tea dressing gets you very close at home.</p>
+            </div>
+        </div>
+        <div class="col-span-3 h-screen bg-slate-300 overflow-y-auto">
+            <div class="bg-slate-400">Ingredients</div>
+        </div>
+    </div>
+    <div></div>
+</body>
+</html>
